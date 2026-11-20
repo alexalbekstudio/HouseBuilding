@@ -54,7 +54,7 @@
 - Prilagođeno brendiranje izveštaja za investitore
 - **Podrška:** direktan kontakt i video onboarding (1h)
 
-### 💼 Enterprise — **kontakt**
+### 💼 Enterprise — **49€/mesec**
 - Namenska instanca (Dedicated VPS)
 - **Self-hosted** opcija (Docker Compose)
 - Prilagođene integracije sa knjigovodstvenim softverima
